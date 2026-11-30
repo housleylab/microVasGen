@@ -2,7 +2,7 @@
 
 **Authors:** Aref Valipour, Housley Lab, Georgia Institute of Technology  
 **Year:** 2026   
-**Repository:** [GitHub TBA]  
+**Repository:** https://github.com/housleylab/microVasGen
 **Manuscript:** [DOI — TBA]
 
 ---
